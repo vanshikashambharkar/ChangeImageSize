@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sizeChange.css" />
+    <title>Image Size Change</title>
+</head>
+
+<body>
+
+    <div class="main">
+        <h1>Sizing an Image</h1>
+        <p>To increase the width of an image by clicking 'Plus' button and decrease by clicking the 'Minus' button. For
+            every actino, the image will change by 5px.</p>
+
+            <img id="image" src="image.jpg">
+            <h2 id="pixelValue"></h2>
+
+            <div class="myBtn">
+
+                <button id="minus" onclick="onDecrement()">-</button>
+                <h2>| 5px |</h2>
+                <button id="plus" onclick="onInscrement()">+</button>
+
+            </div>
+
+            <h2 id="alertMsg"></h2>
+
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
